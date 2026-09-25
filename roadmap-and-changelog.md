@@ -271,7 +271,7 @@ it is stable and feature-complete, and **no date is set**.
 | **Feature Requests** | Create detailed issue with use case | Prioritization consideration |
 | **Test Beta Releases** | Join beta channel | Early feedback and testing |
 | **Share Use Cases** | Document your deployment scenarios | Feature development guidance |
-| **Contribute Code** | [Development Guide](development.md) | Direct feature implementation |
+| **Contribute Code** | [Development Guide](development) | Direct feature implementation |
 | **Provide Metrics** | Share performance and usage data | Performance improvements |
 
 
@@ -287,8 +287,8 @@ it is stable and feature-complete, and **no date is set**.
 | **Issue Tracker** | [GitHub Issues](https://github.com/rushb-fr/freekiosk/issues) | Report bugs and request features |
 | **Discussions** | [GitHub Discussions](https://github.com/rushb-fr/freekiosk/discussions) | Community feedback |
 | **Contributing** | [Contributing Guide](../CONTRIBUTING.md) | How to contribute code |
-| **Development** | [Development Guide](development.md) | Setup and contribution |
-| **Documentation** | [Docs Home](README.md) | Complete documentation |
+| **Development** | [Development Guide](development) | Setup and contribution |
+| **Documentation** | [Docs Home](README) | Complete documentation |
 
 
 

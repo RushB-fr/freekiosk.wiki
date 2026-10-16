@@ -89,6 +89,8 @@ adb shell dpm set-device-owner com.freekiosk/.DeviceAdminReceiver
 | **REST API** | 40+ HTTP endpoints for device control | [Read →](rest-api) |
 | **MQTT** | Real-time telemetry and Home Assistant discovery | [Read →](MQTT) |
 | **ADB Configuration** | Headless provisioning and scripting | [Read →](adb-configuration) |
+| **Android TV** | Android TV, Google TV and Fire TV: what works, setup, limits | [Read →](android-tv) |
+| **Digital signage** | Playlists built in FreeKiosk Cloud and played by a screen | [Read →](digital-signage) |
 
 ### Advanced Topics
 
